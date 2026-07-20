@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/push-notify.js":    { "maxDuration": 30 },
+    "api/push-subscribe.js": { "maxDuration": 10 },
+    "api/cron-scores.js":    { "maxDuration": 30 }
+  },
+  "headers": [
+    {
+      "source": "/(.*\\.jfif)",
+      "headers": [{ "key": "Content-Type", "value": "image/jpeg" }]
+    }
+  ]
+}

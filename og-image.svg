@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#080808"/>
+      <stop offset="50%" style="stop-color:#1a0000"/>
+      <stop offset="100%" style="stop-color:#080808"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e50000"/>
+      <stop offset="100%" style="stop-color:#b80000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="315" x2="1200" y2="315" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="630" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+
+  <!-- Red accent bar -->
+  <rect x="0" y="0" width="6" height="630" fill="url(#red)"/>
+  <rect x="0" y="620" width="1200" height="4" fill="url(#red)"/>
+
+  <!-- Ball emoji -->
+  <text x="120" y="280" font-size="120" font-family="Arial">⚽</text>
+
+  <!-- KickGrid logo -->
+  <text x="120" y="370" font-family="Arial Black, sans-serif" font-size="80" font-weight="900" fill="white" letter-spacing="-2">Kick</text>
+  <text x="310" y="370" font-family="Arial Black, sans-serif" font-size="80" font-weight="900" fill="#e50000" letter-spacing="-2">Grid</text>
+
+  <!-- Tagline -->
+  <text x="120" y="420" font-family="Arial, sans-serif" font-size="26" fill="rgba(255,255,255,0.5)" letter-spacing="1">The World's Game. One Grid.</text>
+
+  <!-- Divider -->
+  <rect x="120" y="450" width="960" height="1" fill="rgba(255,255,255,0.08)"/>
+
+  <!-- Stats -->
+  <text x="120" y="500" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="white">48</text>
+  <text x="120" y="530" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)">MATCHES</text>
+
+  <text x="340" y="500" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="white">32</text>
+  <text x="340" y="530" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)">NATIONS</text>
+
+  <text x="560" y="500" font-family="Arial Black, sans-serif" font-size="40" font-weight="900" fill="white">3</text>
+  <text x="560" y="530" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)">COUNTRIES</text>
+
+  <!-- Right side: World Cup text -->
+  <text x="780" y="300" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#e50000" letter-spacing="3">2026 FIFA WORLD CUP</text>
+  <text x="780" y="350" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.5)">Live Scores · Standings · Predictions</text>
+  <text x="780" y="385" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.5)">Watch Parties · Prediction League</text>
+
+  <!-- URL -->
+  <text x="780" y="520" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="rgba(255,255,255,0.3)" letter-spacing="1">www.kickgrid.live</text>
+</svg>
